@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Ground and surfaces */
+  --color-ground: #080c14;
+  --color-surface: #0f1623;
+  --color-surface-2: #161e2e;
+  --color-border: #1e2d42;
+  --color-mist: #8899aa;
+  --color-text: #d4e0ee;
+  --color-bright: #f0f6ff;
+
+  /* Signal colors */
+  --color-live: #3b9eff;
+  --color-critical: #ef4444;
+  --color-high: #f97316;
+  --color-medium: #eab308;
+  --color-low: #22c55e;
+  --color-tightened: #ef4444;
+  --color-relaxed: #22c55e;
+  --color-new: #3b9eff;
+  --color-clarified: #8b5cf6;
+
+  /* Type */
+  --font-display: "Syne", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+
+body {
+  background: var(--color-ground);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  /* Wide content (ticker, tables) scrolls inside its own container —
+     the page itself never should. */
+  overflow-x: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
