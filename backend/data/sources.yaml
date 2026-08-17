@@ -1,0 +1,225 @@
+sources:
+
+  # ── INDIA (highest change velocity — 6hr crawl on all) ──────────────────
+
+  - id: in-fiu
+    display_name: "FIU-IND — VASP Registration & AML Obligations"
+    jurisdiction: IN
+    regulator_body: FIU-IND
+    url: "https://fiuindia.gov.in/"
+    crawl_every_hrs: 6
+    affects_cex: true
+    affects_defi: false
+    affects_custody: true
+
+  - id: in-sebi
+    display_name: "SEBI — VDA & Token Securities Oversight"
+    jurisdiction: IN
+    regulator_body: SEBI
+    url: "https://www.sebi.gov.in/press-releases/index.html"
+    crawl_every_hrs: 6
+    affects_cex: true
+    affects_defi: true
+    affects_custody: true
+
+  - id: in-rbi
+    display_name: "RBI — Crypto, CBDC & FEMA Press Releases"
+    jurisdiction: IN
+    regulator_body: RBI
+    url: "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx"
+    crawl_every_hrs: 6
+    affects_cex: true
+    affects_defi: false
+    affects_custody: false
+
+  - id: in-mof
+    display_name: "Ministry of Finance — VDA Tax Rules (30% / 1% TDS)"
+    jurisdiction: IN
+    regulator_body: MoF
+    url: "https://www.incometaxindia.gov.in/pages/tax-on-virtual-digital-assets.aspx"
+    crawl_every_hrs: 24
+    affects_cex: true
+    affects_defi: true
+    affects_custody: true
+
+  # ── UNITED STATES ────────────────────────────────────────────────────────
+
+  - id: us-sec
+    display_name: "SEC — Crypto Enforcement & Token Guidance"
+    jurisdiction: US
+    regulator_body: SEC
+    url: "https://www.sec.gov/litigation/litreleases.shtml"
+    crawl_every_hrs: 12
+    affects_cex: true
+    affects_defi: true
+    affects_custody: false
+
+  - id: us-cftc
+    display_name: "CFTC — Crypto Commodity Rulings & DeFi Guidance"
+    jurisdiction: US
+    regulator_body: CFTC
+    url: "https://www.cftc.gov/PressRoom/PressReleases/index.htm"
+    crawl_every_hrs: 12
+    affects_cex: true
+    affects_defi: true
+    affects_custody: false
+
+  - id: us-fincen
+    display_name: "FinCEN — AML/KYC for VASPs & Travel Rule"
+    jurisdiction: US
+    regulator_body: FinCEN
+    url: "https://www.fincen.gov/resources/statutes-regulations/guidance"
+    crawl_every_hrs: 24
+    affects_cex: true
+    affects_defi: false
+    affects_custody: true
+
+  - id: us-irs
+    display_name: "IRS — Crypto Broker Reporting (Form 1099-DA)"
+    jurisdiction: US
+    regulator_body: IRS
+    url: "https://www.irs.gov/filing/digital-assets"
+    crawl_every_hrs: 48
+    affects_cex: true
+    affects_defi: false
+    affects_custody: true
+
+  - id: us-dfs
+    display_name: "NY DFS — BitLicense & Virtual Currency Guidance"
+    jurisdiction: US
+    regulator_body: NY DFS
+    url: "https://www.dfs.ny.gov/virtual_currency_businesses"
+    crawl_every_hrs: 48
+    affects_cex: true
+    affects_defi: false
+    affects_custody: true
+
+  # ── EUROPEAN UNION ────────────────────────────────────────────────────────
+
+  - id: eu-esma
+    display_name: "ESMA — MiCA CASP Authorization & Guidance"
+    jurisdiction: EU
+    regulator_body: ESMA
+    url: "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica"
+    crawl_every_hrs: 24
+    affects_cex: true
+    affects_defi: true
+    affects_custody: true
+
+  - id: eu-eba
+    display_name: "EBA — Stablecoin & E-Money Token Rules (MiCA)"
+    jurisdiction: EU
+    regulator_body: EBA
+    url: "https://www.eba.europa.eu/regulation-and-policy/asset-referenced-and-e-money-tokens-mica"
+    crawl_every_hrs: 24
+    affects_cex: true
+    affects_defi: false
+    affects_custody: false
+
+  - id: eu-dac8
+    display_name: "EU DAC8 / CARF — Crypto Tax Reporting (live Jan 2026)"
+    jurisdiction: EU
+    regulator_body: EU Commission
+    url: "https://taxation-customs.ec.europa.eu/taxation/tax-transparency-cooperation/administrative-co-operation-and-mutual-assistance/directive-administrative-cooperation-dac/dac8_en"
+    crawl_every_hrs: 48
+    affects_cex: true
+    affects_defi: false
+    affects_custody: true
+
+  # ── UAE ──────────────────────────────────────────────────────────────────
+
+  - id: uae-vara
+    display_name: "VARA Dubai — Rulebook & Enforcement Notices"
+    jurisdiction: UAE
+    regulator_body: VARA
+    url: "https://www.vara.ae/en/regulations/regulatory-notices/"
+    crawl_every_hrs: 24
+    affects_cex: true
+    affects_defi: false
+    affects_custody: true
+
+  - id: uae-adgm
+    display_name: "ADGM FSRA — Abu Dhabi Crypto Framework"
+    jurisdiction: UAE
+    regulator_body: ADGM/FSRA
+    url: "https://www.adgm.com/setting-up/financial-services/virtual-assets"
+    crawl_every_hrs: 48
+    affects_cex: true
+    affects_defi: false
+    affects_custody: true
+
+  # ── SINGAPORE ────────────────────────────────────────────────────────────
+
+  - id: sg-mas
+    display_name: "MAS — DPT Services & MPI License"
+    jurisdiction: SG
+    regulator_body: MAS
+    url: "https://www.mas.gov.sg/regulation/payment-services"
+    crawl_every_hrs: 24
+    affects_cex: true
+    affects_defi: false
+    affects_custody: true
+
+  # ── HONG KONG ────────────────────────────────────────────────────────────
+
+  - id: hk-sfc
+    display_name: "SFC Hong Kong — VASP License & Stablecoin Rules"
+    jurisdiction: HK
+    regulator_body: SFC
+    url: "https://www.sfc.hk/en/Regulatory-functions/Intermediaries/Licensing/Virtual-asset-trading-platforms"
+    crawl_every_hrs: 24
+    affects_cex: true
+    affects_defi: false
+    affects_custody: true
+
+  # ── TIER 2 (48–72hr crawl) ───────────────────────────────────────────────
+
+  - id: uk-fca
+    display_name: "UK FCA — Crypto Asset Registration"
+    jurisdiction: UK
+    regulator_body: FCA
+    url: "https://www.fca.org.uk/firms/cryptoassets-information"
+    crawl_every_hrs: 48
+    affects_cex: true
+    affects_defi: false
+    affects_custody: false
+
+  - id: jp-fsa
+    display_name: "Japan FSA — JVCEA Rules & Stablecoin Framework"
+    jurisdiction: JP
+    regulator_body: FSA
+    url: "https://www.fsa.go.jp/en/news/index.html"
+    crawl_every_hrs: 72
+    affects_cex: true
+    affects_defi: false
+    affects_custody: false
+
+  - id: ch-finma
+    display_name: "Switzerland FINMA — DLT Act & Token Classification"
+    jurisdiction: CH
+    regulator_body: FINMA
+    url: "https://www.finma.ch/en/authorisation/fintech/"
+    crawl_every_hrs: 72
+    affects_cex: true
+    affects_defi: true
+    affects_custody: false
+
+  - id: kr-fsc
+    display_name: "South Korea FSC — VAUPA Enforcement"
+    jurisdiction: KR
+    regulator_body: FSC
+    url: "https://www.fsc.go.kr/eng/pr010101"
+    crawl_every_hrs: 48
+    affects_cex: true
+    affects_defi: false
+    affects_custody: false
+
+  - id: au-asic
+    display_name: "Australia ASIC — Crypto Licensing Consultation"
+    jurisdiction: AU
+    regulator_body: ASIC
+    url: "https://asic.gov.au/regulatory-resources/digital-assets-and-crypto/"
+    crawl_every_hrs: 48
+    affects_cex: true
+    affects_defi: false
+    affects_custody: false

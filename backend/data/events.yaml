@@ -1,0 +1,380 @@
+events:
+- title: EU DAC8 / CARF Crypto Tax Reporting Active
+  plain_summary: EU exchanges must now share customer transaction data with tax authorities across all EU member states.
+  jurisdiction: EU
+  event_type: regulatory_deadline
+  impact_level: high
+  event_date: '2026-01-01'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: MiCA Full Enforcement Deadline
+  plain_summary: All crypto exchanges and wallet providers serving EU users must have MiCA authorization or cease operations.
+  jurisdiction: EU
+  event_type: regulatory_deadline
+  impact_level: critical
+  event_date: '2026-07-01'
+  source_url: https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+  affects_cex: true
+  affects_defi: true
+  affects_custody: true
+- title: California DFAL Live (Crypto Exchange License)
+  plain_summary: California's Digital Financial Assets Law requires all crypto exchanges to hold a DFAL license.
+  jurisdiction: US
+  event_type: regulatory_deadline
+  impact_level: high
+  event_date: '2026-07-01'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: false
+- title: FATF Plenary — Virtual Asset Standards Review
+  plain_summary: The Financial Action Task Force reviews member-country compliance with its virtual asset AML standards, often triggering follow-up national rulemaking.
+  jurisdiction: null
+  event_type: governance
+  impact_level: high
+  event_date: '2026-08-18'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: USDC Monthly Reserve Attestation
+  plain_summary: Circle publishes its monthly independent attestation of USDC reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2026-08-19'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Bitcoin Network Difficulty Epoch Review
+  plain_summary: A routine network checkpoint tracked for market context; no direct regulatory impact.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-08-20'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: SEBI Board Meeting — Crypto Token Classification
+  plain_summary: SEBI's board discusses draft criteria for classifying tokens as securities under Indian law.
+  jurisdiction: IN
+  event_type: governance
+  impact_level: medium
+  event_date: '2026-08-21'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: MiCA Significant Stablecoin Threshold Review
+  plain_summary: ESMA and the EBA jointly review which stablecoins have crossed the transaction-volume threshold requiring 'significant' token status.
+  jurisdiction: EU
+  event_type: audit
+  impact_level: medium
+  event_date: '2026-08-22'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: CME Bitcoin Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME bitcoin futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-08-25'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: VARA Marketing Rulebook Compliance Deadline
+  plain_summary: VASPs operating in Dubai must bring marketing and client communications material into line with VARA's updated rulebook.
+  jurisdiction: UAE
+  event_type: regulatory_deadline
+  impact_level: medium
+  event_date: '2026-08-26'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: false
+- title: Ethereum Core Developer Governance Call
+  plain_summary: Core developers meet to finalize the next network upgrade's scope, including changes relevant to staking custody.
+  jurisdiction: null
+  event_type: governance
+  impact_level: low
+  event_date: '2026-08-28'
+  affects_cex: false
+  affects_defi: true
+  affects_custody: true
+- title: FSC South Korea Exchange Reserve Report Due
+  plain_summary: Licensed exchanges must submit their quarterly cold-storage reserve report to the Financial Services Commission.
+  jurisdiction: KR
+  event_type: audit
+  impact_level: medium
+  event_date: '2026-08-29'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: MAS Stablecoin Framework Full Compliance
+  plain_summary: Single-currency stablecoin issuers in Singapore must fully comply with MAS's reserve and redemption rules.
+  jurisdiction: SG
+  event_type: regulatory_deadline
+  impact_level: high
+  event_date: '2026-08-31'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: Hong Kong SFC Stablecoin Licensing Opens
+  plain_summary: SFC begins accepting license applications for fiat-referenced stablecoin issuers under the new Hong Kong regime.
+  jurisdiction: HK
+  event_type: regulatory_deadline
+  impact_level: high
+  event_date: '2026-09-01'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: USDT Monthly Reserve Attestation
+  plain_summary: Tether publishes its monthly reserve attestation, closely watched given USDT's systemic weight in crypto markets.
+  jurisdiction: null
+  event_type: audit
+  impact_level: low
+  event_date: '2026-09-01'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: ADGM FSRA Quarterly Supervisory Review
+  plain_summary: Abu Dhabi Global Market's regulator conducts its quarterly review of licensed virtual asset firms' compliance status.
+  jurisdiction: UAE
+  event_type: audit
+  impact_level: low
+  event_date: '2026-09-03'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: RBI Monetary Policy Committee — Crypto Commentary Expected
+  plain_summary: RBI's rate-setting meeting typically includes commentary on private crypto assets and CBDC pilot progress.
+  jurisdiction: IN
+  event_type: governance
+  impact_level: low
+  event_date: '2026-09-05'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: false
+- title: SEC Spot Crypto ETF Decision Window Opens
+  plain_summary: The SEC's decision deadline window opens for several pending spot crypto ETF applications.
+  jurisdiction: US
+  event_type: regulatory_deadline
+  impact_level: critical
+  event_date: '2026-09-08'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: SEC Crypto Task Force Roundtable
+  plain_summary: The SEC's crypto task force holds a public roundtable on token classification standards ahead of expected rulemaking.
+  jurisdiction: US
+  event_type: governance
+  impact_level: medium
+  event_date: '2026-09-10'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: FinCEN Travel Rule Threshold Review
+  plain_summary: FinCEN reviews whether to lower the $1,000 Travel Rule reporting threshold for crypto transfers.
+  jurisdiction: US
+  event_type: regulatory_deadline
+  impact_level: medium
+  event_date: '2026-09-15'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: ESMA Guidelines on Crypto Custody Consultation Opens
+  plain_summary: ESMA opens public consultation on detailed custody and segregation-of-assets guidelines under MiCA.
+  jurisdiction: EU
+  event_type: regulatory_deadline
+  impact_level: medium
+  event_date: '2026-09-17'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: true
+- title: Ethereum Quarterly Core Devs Call
+  plain_summary: Core developers review the network's upgrade roadmap, including changes relevant to staking and validator custody rules.
+  jurisdiction: null
+  event_type: governance
+  impact_level: low
+  event_date: '2026-09-19'
+  affects_cex: false
+  affects_defi: true
+  affects_custody: true
+- title: Japan JVCEA Self-Regulatory Standards Update
+  plain_summary: The Japan Virtual and Crypto Assets Exchange Association updates its self-regulatory standards for member exchanges.
+  jurisdiction: JP
+  event_type: regulatory_deadline
+  impact_level: medium
+  event_date: '2026-09-22'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: false
+- title: Australia ASIC Crypto Licensing Regime Consultation Ends
+  plain_summary: ASIC closes its consultation period on a dedicated financial-services licensing regime for crypto asset platforms.
+  jurisdiction: AU
+  event_type: regulatory_deadline
+  impact_level: medium
+  event_date: '2026-09-30'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: false
+- title: EBA Stablecoin Reserve Audit Deadline
+  plain_summary: E-money token issuers under MiCA must submit their first independent reserve audit to the EBA.
+  jurisdiction: EU
+  event_type: audit
+  impact_level: high
+  event_date: '2026-09-30'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: India FSB Peer Review
+  plain_summary: India undergoes Financial Stability Board review, expected to accelerate a formal crypto regulatory framework.
+  jurisdiction: IN
+  event_type: regulatory_deadline
+  impact_level: high
+  event_date: '2026-10-01'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: true
+- title: USDC Monthly Reserve Attestation
+  plain_summary: Circle publishes its monthly independent attestation of USDC reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2026-10-01'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: CFTC DeFi Guidance Comment Period Closes
+  plain_summary: Public comment period closes on the CFTC's proposed guidance for decentralized derivatives protocols.
+  jurisdiction: US
+  event_type: regulatory_deadline
+  impact_level: medium
+  event_date: '2026-10-05'
+  affects_cex: false
+  affects_defi: true
+  affects_custody: false
+- title: CME Bitcoin Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME bitcoin futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-10-10'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: NY DFS BitLicense Fee Schedule Update
+  plain_summary: New York's DFS updates its BitLicense annual fee schedule and cybersecurity reporting requirements.
+  jurisdiction: US
+  event_type: regulatory_deadline
+  impact_level: low
+  event_date: '2026-10-15'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: Switzerland FINMA DLT Act Amendment Consultation Closes
+  plain_summary: Public consultation closes on proposed amendments to Switzerland's DLT Act token classification rules.
+  jurisdiction: CH
+  event_type: regulatory_deadline
+  impact_level: medium
+  event_date: '2026-10-20'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: G20 Finance Ministers — Crypto Coordination Statement
+  plain_summary: G20 finance ministers issue a joint statement on cross-border coordination of crypto-asset supervision.
+  jurisdiction: null
+  event_type: governance
+  impact_level: medium
+  event_date: '2026-10-24'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: false
+- title: VARA Dubai Rulebook Annual Update
+  plain_summary: VARA publishes its annual rulebook revision covering custody, marketing, and technology standards for VASPs.
+  jurisdiction: UAE
+  event_type: regulatory_deadline
+  impact_level: medium
+  event_date: '2026-11-01'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: USDT Monthly Reserve Attestation
+  plain_summary: Tether publishes its monthly reserve attestation, closely watched given USDT's systemic weight in crypto markets.
+  jurisdiction: null
+  event_type: audit
+  impact_level: low
+  event_date: '2026-11-01'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: South Korea VAUPA Second Phase Enforcement
+  plain_summary: The second phase of South Korea's Virtual Asset User Protection Act enforcement begins, covering exchange reserve requirements.
+  jurisdiction: KR
+  event_type: regulatory_deadline
+  impact_level: high
+  event_date: '2026-11-19'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: India VDA Tax Rule Annual Review
+  plain_summary: India's Ministry of Finance conducts its annual review of the 30%/1% TDS virtual digital asset tax regime.
+  jurisdiction: IN
+  event_type: audit
+  impact_level: medium
+  event_date: '2026-11-30'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: true
+- title: UK FCA Crypto Regime Phase 2
+  plain_summary: The FCA's full financial promotions and trading-platform regime for crypto assets comes into force.
+  jurisdiction: UK
+  event_type: regulatory_deadline
+  impact_level: high
+  event_date: '2026-12-01'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: false
+- title: USDC Monthly Reserve Attestation
+  plain_summary: Circle publishes its monthly independent attestation of USDC reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2026-12-01'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: ADGM FSRA Virtual Asset Framework Update
+  plain_summary: Abu Dhabi Global Market's FSRA publishes updated guidance on virtual asset custody and market-making activities.
+  jurisdiction: UAE
+  event_type: regulatory_deadline
+  impact_level: medium
+  event_date: '2026-12-10'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: true
+- title: Japan FSA Stablecoin Framework Review
+  plain_summary: The FSA conducts its scheduled annual review of the JVCEA stablecoin issuance framework.
+  jurisdiction: JP
+  event_type: audit
+  impact_level: medium
+  event_date: '2026-12-15'
+  affects_cex: true
+  affects_defi: false
+  affects_custody: false
+- title: CME Bitcoin Futures Quarterly Expiry
+  plain_summary: Quarterly settlement of CME bitcoin futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-12-18'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: FSB Year-End Crypto Markets Stability Report
+  plain_summary: The Financial Stability Board publishes its year-end assessment of crypto-asset market risks to the global financial system.
+  jurisdiction: null
+  event_type: governance
+  impact_level: medium
+  event_date: '2026-12-22'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: true
