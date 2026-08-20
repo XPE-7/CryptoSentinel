@@ -3,11 +3,11 @@ import LiveTicker from "@/components/home/LiveTicker";
 import TodayCard from "@/components/home/TodayCard";
 import EventsPreview from "@/components/home/EventsPreview";
 import JurisdictionGrid from "@/components/home/JurisdictionGrid";
-import { withFallback } from "@/lib/utils";
+import { localDateKey, withFallback } from "@/lib/utils";
 
 function startOfMonth(): string {
   const now = new Date();
-  return new Date(now.getFullYear(), now.getMonth(), 1).toISOString().slice(0, 10);
+  return localDateKey(new Date(now.getFullYear(), now.getMonth(), 1));
 }
 
 export default async function HomePage() {
@@ -22,7 +22,7 @@ export default async function HomePage() {
     countsByJurisdiction[b.jurisdiction] = (countsByJurisdiction[b.jurisdiction] ?? 0) + 1;
   }
 
-  const today = new Date().toISOString().slice(0, 10);
+  const today = localDateKey(new Date());
   const upcomingEvents = events.filter((e) => e.event_date >= today).slice(0, 3);
 
   return (

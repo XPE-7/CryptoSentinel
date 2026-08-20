@@ -3,13 +3,13 @@ import { api } from "@/lib/api";
 import ChangeCard from "@/components/feed/ChangeCard";
 import FeedFilters from "@/components/feed/FeedFilters";
 import JurisdictionCountBar from "@/components/feed/JurisdictionCountBar";
-import { withFallback } from "@/lib/utils";
+import { localDateKey, withFallback } from "@/lib/utils";
 
 const PAGE_SIZE = 20;
 
 function startOfMonth(): string {
   const now = new Date();
-  return new Date(now.getFullYear(), now.getMonth(), 1).toISOString().slice(0, 10);
+  return localDateKey(new Date(now.getFullYear(), now.getMonth(), 1));
 }
 
 export default async function FeedPage({
