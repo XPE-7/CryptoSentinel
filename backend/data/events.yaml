@@ -63,6 +63,24 @@ events:
   affects_cex: true
   affects_defi: true
   affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-08-21'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-08-21'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
 - title: MiCA Significant Stablecoin Threshold Review
   plain_summary: ESMA and the EBA jointly review which stablecoins have crossed the transaction-volume threshold requiring 'significant' token status.
   jurisdiction: EU
@@ -99,6 +117,42 @@ events:
   affects_cex: false
   affects_defi: true
   affects_custody: true
+- title: Deribit BTC Options Monthly Expiry
+  plain_summary: Deribit's monthly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2026-08-28'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Monthly Expiry
+  plain_summary: Deribit's monthly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2026-08-28'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Bitcoin Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME bitcoin futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-08-28'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Ether Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME ether futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-08-28'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
 - title: FSC South Korea Exchange Reserve Report Due
   plain_summary: Licensed exchanges must submit their quarterly cold-storage reserve report to the Financial Services Commission.
   jurisdiction: KR
@@ -144,6 +198,34 @@ events:
   affects_cex: true
   affects_defi: false
   affects_custody: true
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-09-04'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-09-04'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: US Jobs Report (Non-Farm Payrolls)
+  plain_summary: The Bureau of Labor Statistics publishes the Employment Situation report — the monthly jobs and unemployment data release markets watch most closely after CPI.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: high
+  event_date: '2026-09-04'
+  source_url: https://www.bls.gov/ces/
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
 - title: RBI Monetary Policy Committee — Crypto Commentary Expected
   plain_summary: RBI's rate-setting meeting typically includes commentary on private crypto assets and CBDC pilot progress.
   jurisdiction: IN
@@ -152,6 +234,15 @@ events:
   event_date: '2026-09-05'
   affects_cex: true
   affects_defi: false
+  affects_custody: false
+- title: USDC Monthly Reserve Attestation
+  plain_summary: Circle publishes its monthly independent attestation of USDC reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2026-09-05'
+  affects_cex: true
+  affects_defi: true
   affects_custody: false
 - title: SEC Spot Crypto ETF Decision Window Opens
   plain_summary: The SEC's decision deadline window opens for several pending spot crypto ETF applications.
@@ -171,6 +262,53 @@ events:
   affects_cex: true
   affects_defi: true
   affects_custody: false
+- title: DAI/USDS Monthly Reserve Attestation
+  plain_summary: Sky (MakerDAO) publishes its monthly independent attestation of DAI/USDS reserves, a recurring transparency check watched by regulators.
+  jurisdiction: null
+  event_type: audit
+  impact_level: low
+  event_date: '2026-09-10'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: US PPI Release
+  plain_summary: The Bureau of Labor Statistics publishes the Producer Price Index for the prior month — a leading indicator for consumer inflation.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: medium
+  event_date: '2026-09-10'
+  source_url: https://www.bls.gov/ppi/
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-09-11'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-09-11'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: US CPI Release
+  plain_summary: The Bureau of Labor Statistics publishes the Consumer Price Index for the prior month — the primary US inflation gauge markets watch for Fed policy signals.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: high
+  event_date: '2026-09-11'
+  source_url: https://www.bls.gov/cpi/
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
 - title: FinCEN Travel Rule Threshold Review
   plain_summary: FinCEN reviews whether to lower the $1,000 Travel Rule reporting threshold for crypto transfers.
   jurisdiction: US
@@ -180,6 +318,16 @@ events:
   affects_cex: true
   affects_defi: false
   affects_custody: true
+- title: FOMC Rate Decision
+  plain_summary: The Federal Reserve announces its interest rate decision — the single biggest scheduled market-mover for crypto, since Fed policy drives risk appetite across all assets.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: critical
+  event_date: '2026-09-16'
+  source_url: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
 - title: ESMA Guidelines on Crypto Custody Consultation Opens
   plain_summary: ESMA opens public consultation on detailed custody and segregation-of-assets guidelines under MiCA.
   jurisdiction: EU
@@ -189,6 +337,24 @@ events:
   affects_cex: false
   affects_defi: false
   affects_custody: true
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-09-18'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-09-18'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
 - title: Ethereum Quarterly Core Devs Call
   plain_summary: Core developers review the network's upgrade roadmap, including changes relevant to staking and validator custody rules.
   jurisdiction: null
@@ -205,6 +371,42 @@ events:
   impact_level: medium
   event_date: '2026-09-22'
   affects_cex: true
+  affects_defi: false
+  affects_custody: false
+- title: Deribit BTC Options Monthly Expiry
+  plain_summary: Deribit's monthly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2026-09-25'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Monthly Expiry
+  plain_summary: Deribit's monthly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2026-09-25'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Bitcoin Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME bitcoin futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-09-25'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Ether Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME ether futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-09-25'
+  affects_cex: false
   affects_defi: false
   affects_custody: false
 - title: Australia ASIC Crypto Licensing Regime Consultation Ends
@@ -243,6 +445,43 @@ events:
   affects_cex: true
   affects_defi: true
   affects_custody: false
+- title: USDT Monthly Reserve Attestation
+  plain_summary: Tether publishes its monthly independent attestation of USDT reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2026-10-01'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-10-02'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-10-02'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: US Jobs Report (Non-Farm Payrolls)
+  plain_summary: The Bureau of Labor Statistics publishes the Employment Situation report — the monthly jobs and unemployment data release markets watch most closely after CPI.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: high
+  event_date: '2026-10-02'
+  source_url: https://www.bls.gov/ces/
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
 - title: CFTC DeFi Guidance Comment Period Closes
   plain_summary: Public comment period closes on the CFTC's proposed guidance for decentralized derivatives protocols.
   jurisdiction: US
@@ -251,6 +490,33 @@ events:
   event_date: '2026-10-05'
   affects_cex: false
   affects_defi: true
+  affects_custody: false
+- title: USDC Monthly Reserve Attestation
+  plain_summary: Circle publishes its monthly independent attestation of USDC reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2026-10-05'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-10-09'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-10-09'
+  affects_cex: false
+  affects_defi: false
   affects_custody: false
 - title: CME Bitcoin Futures Monthly Expiry
   plain_summary: Monthly settlement of CME bitcoin futures contracts — routinely tracked for market context, no regulatory action attached.
@@ -261,6 +527,25 @@ events:
   affects_cex: false
   affects_defi: false
   affects_custody: false
+- title: DAI/USDS Monthly Reserve Attestation
+  plain_summary: Sky (MakerDAO) publishes its monthly independent attestation of DAI/USDS reserves, a recurring transparency check watched by regulators.
+  jurisdiction: null
+  event_type: audit
+  impact_level: low
+  event_date: '2026-10-10'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: US CPI Release
+  plain_summary: The Bureau of Labor Statistics publishes the Consumer Price Index for the prior month — the primary US inflation gauge markets watch for Fed policy signals.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: high
+  event_date: '2026-10-14'
+  source_url: https://www.bls.gov/cpi/
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
 - title: NY DFS BitLicense Fee Schedule Update
   plain_summary: New York's DFS updates its BitLicense annual fee schedule and cybersecurity reporting requirements.
   jurisdiction: US
@@ -270,6 +555,24 @@ events:
   affects_cex: true
   affects_defi: false
   affects_custody: true
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-10-16'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-10-16'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
 - title: Switzerland FINMA DLT Act Amendment Consultation Closes
   plain_summary: Public consultation closes on proposed amendments to Switzerland's DLT Act token classification rules.
   jurisdiction: CH
@@ -279,6 +582,24 @@ events:
   affects_cex: true
   affects_defi: true
   affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-10-23'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-10-23'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
 - title: G20 Finance Ministers — Crypto Coordination Statement
   plain_summary: G20 finance ministers issue a joint statement on cross-border coordination of crypto-asset supervision.
   jurisdiction: null
@@ -286,6 +607,52 @@ events:
   impact_level: medium
   event_date: '2026-10-24'
   affects_cex: true
+  affects_defi: false
+  affects_custody: false
+- title: FOMC Rate Decision
+  plain_summary: The Federal Reserve announces its interest rate decision — the single biggest scheduled market-mover for crypto, since Fed policy drives risk appetite across all assets.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: critical
+  event_date: '2026-10-28'
+  source_url: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Monthly Expiry
+  plain_summary: Deribit's monthly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2026-10-30'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Monthly Expiry
+  plain_summary: Deribit's monthly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2026-10-30'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Bitcoin Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME bitcoin futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-10-30'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Ether Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME ether futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-10-30'
+  affects_cex: false
   affects_defi: false
   affects_custody: false
 - title: VARA Dubai Rulebook Annual Update
@@ -306,6 +673,80 @@ events:
   affects_cex: true
   affects_defi: true
   affects_custody: false
+- title: USDC Monthly Reserve Attestation
+  plain_summary: Circle publishes its monthly independent attestation of USDC reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2026-11-05'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-11-06'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-11-06'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: US Jobs Report (Non-Farm Payrolls)
+  plain_summary: The Bureau of Labor Statistics publishes the Employment Situation report — the monthly jobs and unemployment data release markets watch most closely after CPI.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: high
+  event_date: '2026-11-06'
+  source_url: https://www.bls.gov/ces/
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: DAI/USDS Monthly Reserve Attestation
+  plain_summary: Sky (MakerDAO) publishes its monthly independent attestation of DAI/USDS reserves, a recurring transparency check watched by regulators.
+  jurisdiction: null
+  event_type: audit
+  impact_level: low
+  event_date: '2026-11-10'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: US CPI Release
+  plain_summary: The Bureau of Labor Statistics publishes the Consumer Price Index for the prior month — the primary US inflation gauge markets watch for Fed policy signals.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: high
+  event_date: '2026-11-10'
+  source_url: https://www.bls.gov/cpi/
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-11-13'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-11-13'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
 - title: South Korea VAUPA Second Phase Enforcement
   plain_summary: The second phase of South Korea's Virtual Asset User Protection Act enforcement begins, covering exchange reserve requirements.
   jurisdiction: KR
@@ -315,6 +756,60 @@ events:
   affects_cex: true
   affects_defi: false
   affects_custody: true
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-11-20'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-11-20'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit BTC Options Monthly Expiry
+  plain_summary: Deribit's monthly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2026-11-27'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Monthly Expiry
+  plain_summary: Deribit's monthly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2026-11-27'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Bitcoin Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME bitcoin futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-11-27'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Ether Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME ether futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-11-27'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
 - title: India VDA Tax Rule Annual Review
   plain_summary: India's Ministry of Finance conducts its annual review of the 30%/1% TDS virtual digital asset tax regime.
   jurisdiction: IN
@@ -342,6 +837,62 @@ events:
   affects_cex: true
   affects_defi: true
   affects_custody: false
+- title: USDT Monthly Reserve Attestation
+  plain_summary: Tether publishes its monthly independent attestation of USDT reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2026-12-01'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-12-04'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-12-04'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: US Jobs Report (Non-Farm Payrolls)
+  plain_summary: The Bureau of Labor Statistics publishes the Employment Situation report — the monthly jobs and unemployment data release markets watch most closely after CPI.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: high
+  event_date: '2026-12-04'
+  source_url: https://www.bls.gov/ces/
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: USDC Monthly Reserve Attestation
+  plain_summary: Circle publishes its monthly independent attestation of USDC reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2026-12-05'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: FOMC Rate Decision
+  plain_summary: The Federal Reserve announces its interest rate decision — the single biggest scheduled market-mover for crypto, since Fed policy drives risk appetite across all assets.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: critical
+  event_date: '2026-12-09'
+  source_url: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
 - title: ADGM FSRA Virtual Asset Framework Update
   plain_summary: Abu Dhabi Global Market's FSRA publishes updated guidance on virtual asset custody and market-making activities.
   jurisdiction: UAE
@@ -351,6 +902,43 @@ events:
   affects_cex: true
   affects_defi: false
   affects_custody: true
+- title: DAI/USDS Monthly Reserve Attestation
+  plain_summary: Sky (MakerDAO) publishes its monthly independent attestation of DAI/USDS reserves, a recurring transparency check watched by regulators.
+  jurisdiction: null
+  event_type: audit
+  impact_level: low
+  event_date: '2026-12-10'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: US CPI Release
+  plain_summary: The Bureau of Labor Statistics publishes the Consumer Price Index for the prior month — the primary US inflation gauge markets watch for Fed policy signals.
+  jurisdiction: US
+  event_type: economic_data
+  impact_level: high
+  event_date: '2026-12-10'
+  source_url: https://www.bls.gov/cpi/
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-12-11'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-12-11'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
 - title: Japan FSA Stablecoin Framework Review
   plain_summary: The FSA conducts its scheduled annual review of the JVCEA stablecoin issuance framework.
   jurisdiction: JP
@@ -369,6 +957,24 @@ events:
   affects_cex: false
   affects_defi: false
   affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-12-18'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-12-18'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
 - title: FSB Year-End Crypto Markets Stability Report
   plain_summary: The Financial Stability Board publishes its year-end assessment of crypto-asset market risks to the global financial system.
   jurisdiction: null
@@ -378,3 +984,291 @@ events:
   affects_cex: true
   affects_defi: true
   affects_custody: true
+- title: Deribit BTC Options Monthly Expiry
+  plain_summary: Deribit's monthly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2026-12-25'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Monthly Expiry
+  plain_summary: Deribit's monthly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2026-12-25'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Bitcoin Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME bitcoin futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-12-25'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Ether Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME ether futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2026-12-25'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-01-01'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-01-01'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: USDT Monthly Reserve Attestation
+  plain_summary: Tether publishes its monthly independent attestation of USDT reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2027-01-01'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: USDC Monthly Reserve Attestation
+  plain_summary: Circle publishes its monthly independent attestation of USDC reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2027-01-05'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-01-08'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-01-08'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: DAI/USDS Monthly Reserve Attestation
+  plain_summary: Sky (MakerDAO) publishes its monthly independent attestation of DAI/USDS reserves, a recurring transparency check watched by regulators.
+  jurisdiction: null
+  event_type: audit
+  impact_level: low
+  event_date: '2027-01-10'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-01-15'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-01-15'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-01-22'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-01-22'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit BTC Options Monthly Expiry
+  plain_summary: Deribit's monthly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2027-01-29'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Monthly Expiry
+  plain_summary: Deribit's monthly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2027-01-29'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Bitcoin Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME bitcoin futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-01-29'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Ether Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME ether futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-01-29'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: USDT Monthly Reserve Attestation
+  plain_summary: Tether publishes its monthly independent attestation of USDT reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2027-02-01'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-02-05'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-02-05'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: USDC Monthly Reserve Attestation
+  plain_summary: Circle publishes its monthly independent attestation of USDC reserves, a recurring transparency check watched by regulators.
+  jurisdiction: US
+  event_type: audit
+  impact_level: low
+  event_date: '2027-02-05'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: DAI/USDS Monthly Reserve Attestation
+  plain_summary: Sky (MakerDAO) publishes its monthly independent attestation of DAI/USDS reserves, a recurring transparency check watched by regulators.
+  jurisdiction: null
+  event_type: audit
+  impact_level: low
+  event_date: '2027-02-10'
+  affects_cex: true
+  affects_defi: true
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-02-12'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-02-12'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit BTC Options Weekly Expiry
+  plain_summary: Deribit's weekly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-02-19'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Weekly Expiry
+  plain_summary: Deribit's weekly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-02-19'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit BTC Options Monthly Expiry
+  plain_summary: Deribit's monthly BTC options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2027-02-26'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: Deribit ETH Options Monthly Expiry
+  plain_summary: Deribit's monthly ETH options contracts settle — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: null
+  event_type: token_event
+  impact_level: medium
+  event_date: '2027-02-26'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Bitcoin Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME bitcoin futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-02-26'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
+- title: CME Ether Futures Monthly Expiry
+  plain_summary: Monthly settlement of CME ether futures contracts — routinely tracked for market context, no regulatory action attached.
+  jurisdiction: US
+  event_type: token_event
+  impact_level: low
+  event_date: '2027-02-26'
+  affects_cex: false
+  affects_defi: false
+  affects_custody: false
