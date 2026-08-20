@@ -16,6 +16,7 @@ const TYPES = [
   { value: "token_event", label: "Token event" },
   { value: "governance", label: "Governance vote" },
   { value: "audit", label: "Audit date" },
+  { value: "economic_data", label: "Economic data" },
 ];
 
 function fromCsv(value: string | null): string[] {

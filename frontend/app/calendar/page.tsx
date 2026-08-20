@@ -2,42 +2,58 @@ import Link from "next/link";
 import { api } from "@/lib/api";
 import CalendarFilters from "@/components/calendar/CalendarFilters";
 import WeekNav from "@/components/calendar/WeekNav";
-import DayGroup from "@/components/calendar/DayGroup";
+import WeekTable from "@/components/calendar/WeekTable";
+import MonthNav from "@/components/calendar/MonthNav";
 import MonthGrid from "@/components/calendar/MonthGrid";
-
-function mondayOf(date: Date): Date {
-  const d = new Date(date);
-  const day = d.getDay(); // 0 = Sunday
-  const diff = day === 0 ? -6 : 1 - day;
-  d.setDate(d.getDate() + diff);
-  d.setHours(0, 0, 0, 0);
-  return d;
-}
-
-function toIso(date: Date): string {
-  return date.toISOString().slice(0, 10);
-}
+import UpNext from "@/components/calendar/UpNext";
+import type { CalendarEvent } from "@/lib/types";
+import { localDateKey, mondayOf, parseDateKey } from "@/lib/utils";
 
 export default async function CalendarPage({
   searchParams,
 }: {
-  searchParams: { jurisdiction?: string; impact?: string; type?: string; week?: string; view?: string };
+  searchParams: { jurisdiction?: string; impact?: string; type?: string; week?: string; month?: string; view?: string };
 }) {
-  // Regulatory deadlines land a few times a month, not daily like forex
-  // data — a single week is usually empty, so month is the more useful
-  // default. Week view (the ForexFactory-style day-by-day drill-down)
-  // is still fully available via the toggle.
-  const view = searchParams.view === "week" ? "week" : "month";
-  const weekStart = mondayOf(searchParams.week ? new Date(searchParams.week) : new Date());
+  // Week is the ForexFactory-style default — the calendar now carries
+  // enough real recurring crypto market-structure events (options/futures
+  // expiry, stablecoin attestations, macro data releases) plus curated
+  // regulatory deadlines that most weeks have real content.
+  const view = searchParams.view === "month" ? "month" : "week";
+
+  const weekStart = mondayOf(searchParams.week ? parseDateKey(searchParams.week) : new Date());
   const weekEnd = new Date(weekStart);
   weekEnd.setDate(weekEnd.getDate() + 6);
 
-  const events = await api.calendar({
+  const monthStart = searchParams.month
+    ? (() => {
+        const [y, m] = searchParams.month!.split("-").map(Number);
+        return new Date(y, m - 1, 1);
+      })()
+    : new Date(new Date().getFullYear(), new Date().getMonth(), 1);
+  const monthEnd = new Date(monthStart.getFullYear(), monthStart.getMonth() + 1, 0);
+
+  const filters = {
     jurisdiction: searchParams.jurisdiction,
     impact: searchParams.impact,
     type: searchParams.type,
-    ...(view === "week" ? { date_from: toIso(weekStart), date_to: toIso(weekEnd) } : {}),
-  });
+  };
+
+  const today = new Date();
+  const upNextWindowEnd = new Date(today);
+  upNextWindowEnd.setDate(upNextWindowEnd.getDate() + 90);
+
+  const [viewEvents, upNextEvents] = await Promise.all([
+    api.calendar({
+      ...filters,
+      ...(view === "week"
+        ? { date_from: localDateKey(weekStart), date_to: localDateKey(weekEnd) }
+        : { date_from: localDateKey(monthStart), date_to: localDateKey(monthEnd) }),
+    }),
+    // Deliberately not scoped to the visible week/month — this is what
+    // makes a high-impact event three weeks out visible without having
+    // to guess which week to click "Next" into.
+    api.calendar({ ...filters, date_from: localDateKey(today), date_to: localDateKey(upNextWindowEnd) }),
+  ]);
 
   const days = Array.from({ length: 7 }, (_, i) => {
     const d = new Date(weekStart);
@@ -45,14 +61,20 @@ export default async function CalendarPage({
     return d;
   });
 
+  const eventsByDay = new Map<string, CalendarEvent[]>();
+  for (const event of viewEvents) {
+    const key = event.event_date;
+    eventsByDay.set(key, [...(eventsByDay.get(key) ?? []), event]);
+  }
+
   return (
-    <main className="mx-auto max-w-4xl px-6 py-10">
+    <main className="mx-auto max-w-5xl px-6 py-10">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="font-display text-3xl font-bold text-bright">Calendar</h1>
           <p className="mt-2 text-mist">
-            What&apos;s coming — regulatory deadlines, token events, and governance votes across every
-            jurisdiction we track.
+            What&apos;s coming — regulatory deadlines, token events, governance votes, and market-moving
+            economic data across every jurisdiction we track.
           </p>
         </div>
         <div className="flex gap-1 rounded-md border border-border p-0.5">
@@ -79,26 +101,18 @@ export default async function CalendarPage({
 
       <div className="mt-8 flex flex-col gap-4">
         <CalendarFilters />
+        <UpNext events={upNextEvents} />
 
         {view === "week" ? (
           <>
             <WeekNav weekStart={weekStart} />
-            <div className="flex flex-col gap-4">
-              {days.map((day) => {
-                const dayEvents = events.filter((e) => {
-                  const eventDate = new Date(e.event_date + "T00:00:00");
-                  return (
-                    eventDate.getFullYear() === day.getFullYear() &&
-                    eventDate.getMonth() === day.getMonth() &&
-                    eventDate.getDate() === day.getDate()
-                  );
-                });
-                return <DayGroup key={day.toISOString()} date={day} events={dayEvents} />;
-              })}
-            </div>
+            <WeekTable days={days} eventsByDay={eventsByDay} />
           </>
         ) : (
-          <MonthGrid events={events} />
+          <>
+            <MonthNav monthStart={monthStart} />
+            <MonthGrid events={viewEvents} monthStart={monthStart} />
+          </>
         )}
       </div>
     </main>

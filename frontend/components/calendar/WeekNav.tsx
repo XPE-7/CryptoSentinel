@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter, useSearchParams } from "next/navigation";
+import { localDateKey } from "@/lib/utils";
 
 function formatRange(start: Date, end: Date): string {
   // Always including the month on both ends avoids an Intl.DateTimeFormat
@@ -21,7 +22,7 @@ export default function WeekNav({ weekStart }: { weekStart: Date }) {
   function goToWeek(startDate: Date | null) {
     const params = new URLSearchParams(searchParams.toString());
     if (startDate) {
-      params.set("week", startDate.toISOString().slice(0, 10));
+      params.set("week", localDateKey(startDate));
     } else {
       params.delete("week");
     }
