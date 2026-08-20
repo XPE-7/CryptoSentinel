@@ -26,7 +26,7 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
-sys.stdout.reconfigure(errors="replace")
+sys.stdout.reconfigure(errors="replace", line_buffering=True)
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from config import load_source_registry  # noqa: E402
@@ -64,19 +64,22 @@ def fetch_snapshot_timestamps(url: str, months_back: int, interval_days: int) ->
     # archive.org's CDX API is a free public service and noticeably
     # flaky under repeated queries — worth a couple of retries with a
     # generous timeout rather than treating a stall as "no history".
-    resp = None
+    # A 200 OK with an empty/malformed body counts as a failure too:
+    # that's a real thing archive.org does under load, and resp.json()
+    # needs to happen inside the retry loop or a bad body here crashes
+    # the whole batch instead of just this one source.
+    rows = None
     for attempt in range(3):
         try:
             resp = requests.get(CDX_API, params=params, headers={"User-Agent": USER_AGENT}, timeout=60)
             resp.raise_for_status()
+            rows = resp.json()
             break
-        except requests.exceptions.RequestException as exc:
+        except (requests.exceptions.RequestException, ValueError) as exc:
             if attempt == 2:
                 raise
             print(f"  CDX API request failed ({exc}), retrying...")
             time.sleep(10)
-
-    rows = resp.json()
     if len(rows) <= 1:
         return []
 
@@ -170,11 +173,22 @@ def main() -> None:
     registry = {s["id"]: s for s in load_source_registry()}
 
     total_changes = 0
+    failed_sources = []
     for source_id in requested_ids:
         if source_id not in registry:
             print(f"unknown source id: {source_id}, skipping")
             continue
-        total_changes += bootstrap_source(registry[source_id], args.months, args.interval_days)
+        try:
+            total_changes += bootstrap_source(registry[source_id], args.months, args.interval_days)
+        except Exception as exc:  # noqa: BLE001
+            # One source's history being unreachable shouldn't cost us
+            # the results already found for every other source in this
+            # run — log it, keep going, report it at the end.
+            print(f"  {source_id}: FAILED ENTIRELY ({exc}), moving to next source")
+            failed_sources.append(source_id)
+
+    if failed_sources:
+        print(f"\nSources that failed entirely and may need a retry: {', '.join(failed_sources)}")
 
     print(f"\n{'=' * 60}\nDone. {total_changes} real historical changes added across {len(requested_ids)} sources.\n{'=' * 60}")
 

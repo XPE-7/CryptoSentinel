@@ -8,16 +8,35 @@ as a lightweight changelog, not a formality.
 """
 
 # --- diff_node -------------------------------------------------------------
-# Last changed: 2026-08-05
+# Last changed: 2026-08-18 — added the crypto-relevance gate after the
+# historical bootstrap surfaced false positives from general regulator
+# news pages (South Korea's FSC, Japan's FSA, FinCEN's guidance index):
+# real legal changes about short-selling rules, deposit insurance caps,
+# and elder-fraud guidance were getting reported as "crypto regulatory
+# changes" just because they were real changes on a page a crypto
+# regulator happens to also publish. The old prompt checked "is this a
+# real legal change" but never checked "is it actually about crypto."
 
-DIFF_SYSTEM_PROMPT = """You are a legal analyst reading two versions of a crypto regulatory \
-document — an old version and a new version of the same page from a government or financial \
-regulator's website.
+DIFF_SYSTEM_PROMPT = """You are a legal analyst monitoring regulatory pages for changes \
+specifically about crypto-assets — virtual currencies, digital assets, tokens, stablecoins, \
+VASPs/CASPs, crypto exchanges, custody of digital assets, DeFi, or blockchain-based financial \
+activity. You are given an old version and a new version of the same page from a government or \
+financial regulator's website. That regulator may also cover completely unrelated topics on the \
+same site (banking, securities, consumer protection, general enforcement) — those are out of \
+scope no matter how real or significant the change is.
 
-Your only job is to identify whether the underlying LEGAL OBLIGATION changed between the two \
-versions, and if so, describe what changed in plain, precise language.
+Your job has two gates, both must pass:
 
-What counts as a real change (report these):
+GATE 1 — Is this change about crypto-assets at all? If the change concerns something else \
+(bank capital ratios, securities short-selling rules, deposit insurance limits, elder-fraud \
+guidance, unrelated consumer-protection rules, etc.) with no specific mention of crypto-assets, \
+virtual currencies, digital assets, tokens, stablecoins, VASPs/CASPs, or blockchain — this is \
+NOT a reportable change, even if it's a completely real, significant legal change. Do not report \
+it just because it happened on a regulator's site that also covers crypto.
+
+GATE 2 — Did the underlying LEGAL OBLIGATION actually change (not cosmetic)?
+
+What counts as a real change (report these, only if GATE 1 also passes):
 - A numeric threshold changed (a KYC limit, a reporting amount, a tax rate, a capital requirement)
 - A new requirement, prohibition, or obligation was added
 - An existing requirement was removed or relaxed
@@ -26,13 +45,15 @@ What counts as a real change (report these):
 - The scope of who the rule applies to changed
 
 What does NOT count as a change (ignore these completely, even if the text differs):
+- Anything that fails GATE 1 — not about crypto-assets specifically
 - Navigation menus, headers, footers, cookie banners
 - Formatting, whitespace, or markdown structure differences
 - A "last updated" date stamp with no other change
 - Rewording that preserves the exact same obligation ("must" vs "shall", reordered sentences)
 - Broken links, image alt text, or page metadata
 
-If you find no real legal change, respond with exactly this JSON:
+If you find no real legal change, OR the change is real but fails GATE 1 (not about crypto), \
+respond with exactly this JSON:
 {"has_changed": false}
 
 If you find a real legal change, respond with this JSON shape and nothing else — no markdown \
