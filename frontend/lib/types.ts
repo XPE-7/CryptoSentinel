@@ -100,7 +100,7 @@ export interface CalendarEvent {
   title: string;
   plain_summary: string;
   jurisdiction: string | null;
-  event_type: "regulatory_deadline" | "token_event" | "governance" | "audit";
+  event_type: "regulatory_deadline" | "token_event" | "governance" | "audit" | "economic_data";
   impact_level: "critical" | "high" | "medium" | "low";
   event_date: string;
   source_url: string | null;
