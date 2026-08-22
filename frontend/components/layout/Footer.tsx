@@ -5,7 +5,7 @@ export default function Footer() {
         <p className="font-display text-base text-bright">CryptoSentinel</p>
         <p className="mt-1">Every rule. Every country. Nothing missed.</p>
         <p className="mt-4 font-mono text-xs text-mist/70">
-          Built with LangGraph, Cerebras, Qdrant, and Langfuse — see /sources for the live agent trace.
+          Built with LangGraph, Gemini, Qdrant, and Langfuse — see /sources for the live agent trace.
         </p>
       </div>
     </footer>
