@@ -13,3 +13,4 @@ frontend/.env.local
 # OS / editor
 .DS_Store
 *.log
+CryptoSentinel-Build-Brief.md
