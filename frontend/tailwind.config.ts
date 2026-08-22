@@ -46,7 +46,7 @@ const config: Config = {
         },
       },
       animation: {
-        ticker: "ticker 75s linear infinite",
+        ticker: "ticker 150s linear infinite",
         "flash-in": "flash-in 1.5s ease-out",
       },
     },
