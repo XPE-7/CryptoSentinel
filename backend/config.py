@@ -35,12 +35,16 @@ class Settings(BaseSettings):
     database_url: str = ""
 
     gemini_api_key: str = ""
-    # Reasoning-heavy work (the semantic diff) gets the bigger model.
-    # Classification-style work (impact, contradiction) gets the lite one.
-    # Both sit on Gemini's free tier (aistudio.google.com), which is a
-    # recurring per-day/per-minute quota rather than a one-time credit
-    # pool — see services/llm.py for why we moved off it.
-    gemini_reasoning_model: str = "gemini-3.5-flash"
+    # Both roles point at the same model on purpose. gemini-3.5-flash's
+    # free tier caps at 20 requests *per day* project-wide — a single
+    # pass over 21 sources blows through that on diff calls alone, since
+    # diff runs on every crawl regardless of whether anything changed.
+    # gemini-3.5-flash-lite's cap is 15 requests *per minute* instead, a
+    # recurring quota that resets constantly rather than a hard daily
+    # ceiling, and it matched flash exactly on the diff test suite
+    # (4/5 both, same case missed) — so there's no quality tradeoff for
+    # using it everywhere. See services/llm.py for the Cerebras history.
+    gemini_reasoning_model: str = "gemini-3.5-flash-lite"
     gemini_fast_model: str = "gemini-3.5-flash-lite"
 
     firecrawl_api_key: str = ""
