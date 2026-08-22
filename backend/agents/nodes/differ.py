@@ -28,7 +28,7 @@ def run_diff(previous_content: str, current_content: str) -> SemanticDiff | None
     result = complete_json(
         system=DIFF_SYSTEM_PROMPT,
         user=build_diff_user_prompt(previous_content, current_content),
-        model=settings.cerebras_reasoning_model,
+        model=settings.gemini_reasoning_model,
         temperature=0.1,
         max_tokens=1800,  # 1000 was too tight — long cited_passages could truncate the JSON mid-string
     )

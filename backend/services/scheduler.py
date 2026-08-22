@@ -64,7 +64,7 @@ def start_scheduler() -> BackgroundScheduler:
     scheduler = BackgroundScheduler(executors={"default": APSThreadPoolExecutor(max_workers=5)})
 
     # Stagger first runs two minutes apart so 21 sources don't all hit
-    # Firecrawl/Cerebras/Voyage in the same instant on startup.
+    # Firecrawl/Gemini/Voyage in the same instant on startup.
     for i, source in enumerate(load_source_registry()):
         first_run = datetime.now() + timedelta(minutes=2 * i)
         scheduler.add_job(

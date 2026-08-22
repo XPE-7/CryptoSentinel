@@ -33,7 +33,7 @@ def find_contradictions(
     result = complete_json(
         system=CONTRADICTION_SYSTEM_PROMPT,
         user=build_contradiction_user_prompt(jurisdiction, diff.what_changed, candidates),
-        model=settings.cerebras_fast_model,
+        model=settings.gemini_fast_model,
         temperature=0.1,
         max_tokens=800,
     )

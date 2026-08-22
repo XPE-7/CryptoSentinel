@@ -1,7 +1,7 @@
 """
 impact_node — runs the same diff through three separate profile
 assessments (CEX, DeFi, Custodian). This is a classification task, not
-a reasoning-heavy one, so it uses the fast Cerebras model.
+a reasoning-heavy one, so it uses the fast/lite Gemini model.
 
 The three calls are independent of each other — none of them need to see
 the others' output — so they're natural candidates for concurrent
@@ -27,7 +27,7 @@ def assess_profile(profile_key: str, diff: SemanticDiff) -> ImpactAssessment:
     result = complete_json(
         system=IMPACT_SYSTEM_PROMPT,
         user=build_impact_user_prompt(profile_key, diff.what_changed, diff.new_obligation, diff.change_type),
-        model=settings.cerebras_fast_model,
+        model=settings.gemini_fast_model,
         temperature=0.1,
         max_tokens=500,
     )

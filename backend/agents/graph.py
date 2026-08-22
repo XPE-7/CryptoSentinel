@@ -5,8 +5,8 @@ The LangGraph wiring. Five nodes, each one responsibility:
 
 A crawl that finds nothing new, or a diff that turns out to be cosmetic,
 short-circuits straight to END — impact and contradiction assessment
-only ever run on confirmed real changes, which is also what keeps the
-Cerebras bill down.
+only ever run on confirmed real changes, which is also what keeps LLM
+usage inside the free tier.
 """
 
 import uuid

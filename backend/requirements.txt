@@ -6,7 +6,7 @@ pydantic-settings==2.6.0
 # Agents
 langgraph==0.2.45
 langchain-core==0.3.15
-cerebras-cloud-sdk==1.19.0
+openai==1.93.0  # points at Gemini's OpenAI-compatible endpoint, see services/llm.py
 
 # Storage
 qdrant-client==1.12.1
@@ -19,9 +19,10 @@ alembic==1.14.0
 langfuse==2.53.9
 
 # Scraping
-firecrawl-py==1.6.4
 requests==2.32.4
 beautifulsoup4==4.12.3
+playwright==1.48.0
+firecrawl-py==1.6.4
 
 # Scheduling
 apscheduler==3.10.4

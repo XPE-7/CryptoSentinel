@@ -30,27 +30,34 @@ def check_postgres(settings) -> None:
         conn.execute(text("SELECT 1"))
 
 
-def check_cerebras(settings) -> None:
+def check_gemini(settings) -> None:
     from services.llm import complete
 
     reply = complete(
         system="Reply with exactly one word.",
         user="Say 'ok'.",
-        model=settings.cerebras_fast_model,
+        model=settings.gemini_fast_model,
         max_tokens=5,
     )
     if not reply or not reply.strip():
-        raise RuntimeError("Cerebras returned an empty reply")
+        raise RuntimeError("Gemini returned an empty reply")
 
 
-def check_firecrawl(settings) -> None:
+def check_firecrawl(settings) -> str | None:
+    """
+    Optional, not required: the scraper's primary paths (requests,
+    then a local headless-Chromium Playwright fetch) are both free and
+    don't touch Firecrawl at all. This only matters if you want it as
+    a last-resort fallback on top of those.
+    """
+    if not settings.firecrawl_api_key:
+        return "not configured — scraper works fine without it (see services/scraper.py)"
+
     from firecrawl import FirecrawlApp
 
-    if not settings.firecrawl_api_key:
-        raise RuntimeError("FIRECRAWL_API_KEY is not set")
-    # Constructing the client is enough to validate the key format;
-    # an actual scrape happens in Phase 2's scraper test.
+    # Constructing the client only validates the key format, not quota.
     FirecrawlApp(api_key=settings.firecrawl_api_key)
+    return None
 
 
 def check_langfuse(settings) -> None:
@@ -68,7 +75,7 @@ def check_langfuse(settings) -> None:
 CHECKS = [
     ("Qdrant", check_qdrant),
     ("Postgres", check_postgres),
-    ("Cerebras", check_cerebras),
+    ("Gemini", check_gemini),
     ("Firecrawl", check_firecrawl),
     ("Langfuse", check_langfuse),
 ]
@@ -80,8 +87,11 @@ def main() -> None:
 
     for name, check in CHECKS:
         try:
-            check(settings)
-            print(f"  [OK]   {name}")
+            note = check(settings)
+            if note:
+                print(f"  [SKIP] {name}: {note}")
+            else:
+                print(f"  [OK]   {name}")
         except Exception as exc:  # noqa: BLE001 - we want to report and continue
             failures.append(name)
             print(f"  [FAIL] {name}: {exc}")

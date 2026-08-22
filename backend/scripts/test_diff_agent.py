@@ -111,7 +111,7 @@ def main() -> None:
     passed = 0
     for i, (name, previous, current, expected) in enumerate(CASES):
         if i > 0:
-            time.sleep(3)  # Cerebras is generous, but no need to hammer it
+            time.sleep(3)  # Gemini's free tier is generous, but no need to hammer it
 
         print(f"\n[{i + 1}/{len(CASES)}] {name}")
         diff = run_diff(previous, current)

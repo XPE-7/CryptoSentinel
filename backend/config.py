@@ -34,11 +34,14 @@ class Settings(BaseSettings):
 
     database_url: str = ""
 
-    cerebras_api_key: str = ""
-    # Reasoning-heavy work (the semantic diff) gets the big model.
-    # Classification-style work (impact, contradiction) gets the fast one.
-    cerebras_reasoning_model: str = "gpt-oss-120b"
-    cerebras_fast_model: str = "gemma-4-31b"
+    gemini_api_key: str = ""
+    # Reasoning-heavy work (the semantic diff) gets the bigger model.
+    # Classification-style work (impact, contradiction) gets the lite one.
+    # Both sit on Gemini's free tier (aistudio.google.com), which is a
+    # recurring per-day/per-minute quota rather than a one-time credit
+    # pool — see services/llm.py for why we moved off it.
+    gemini_reasoning_model: str = "gemini-3.5-flash"
+    gemini_fast_model: str = "gemini-3.5-flash-lite"
 
     firecrawl_api_key: str = ""
 

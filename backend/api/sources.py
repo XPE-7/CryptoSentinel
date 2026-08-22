@@ -13,7 +13,7 @@ router = APIRouter()
 # The manual "Crawl now" button is intentionally unauthenticated — it's
 # a public demo feature. Without a cooldown, anyone who finds the URL
 # could loop it across every source and burn through the Firecrawl /
-# Cerebras / Voyage quotas in seconds. A per-source cooldown, tracked
+# Gemini / Voyage quotas in seconds. A per-source cooldown, tracked
 # in-process, is enough for a single-instance deployment; it doesn't
 # need to survive a restart.
 CRAWL_COOLDOWN = timedelta(minutes=5)
