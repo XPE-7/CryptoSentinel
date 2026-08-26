@@ -2,7 +2,7 @@
 
 Crypto regulation changes constantly, across a dozen different regulators, and almost none of them agree with each other. CryptoSentinel watches the primary sources — SEC, FCA, MAS, RBI, FINMA, and 17 others — and turns raw regulatory text into something a person can actually use: what changed, whether it matters to you, and whether two countries are now telling you contradictory things.
 
-Live at **[crypto-sentinel-orcin.vercel.app](https://crypto-sentinel-orcin.vercel.app)**.
+Live at **[crypto-sentinel-orcin.vercel.app](https://crypto-sentinel-orcin.vercel.app)**. A short visual overview is in [`docs/CryptoSentinel-Overview.pdf`](docs/CryptoSentinel-Overview.pdf).
 
 ## What it actually does
 
